@@ -1,8 +1,8 @@
 /* Service worker: deixa o painel abrir rápido e funcionar sem internet
    (mostra a última versão baixada). Ao mudar arquivos do painel, aumente a VERSAO. */
-const VERSAO = "radar-v11";
+const VERSAO = "radar-v12";
 const ARQUIVOS = [
-  "./", "index.html", "estilo.css?v=11", "futurista.css?v=11", "app.js?v=11", "manifest.webmanifest",
+  "./", "index.html", "estilo.css?v=12", "futurista.css?v=12", "app.js?v=12", "manifest.webmanifest",
   "icones/icone.svg", "icones/icone-192.png", "icones/icone-512.png",
 ];
 

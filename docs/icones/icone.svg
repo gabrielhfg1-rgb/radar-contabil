@@ -1,12 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="96" fill="#0f3d5e"/>
-  <g fill="none" stroke="#7fb8e0" stroke-width="14" opacity="0.9">
-    <circle cx="256" cy="256" r="150"/>
-    <circle cx="256" cy="256" r="95" opacity="0.7"/>
-    <circle cx="256" cy="256" r="40" opacity="0.5"/>
+  <defs>
+    <radialGradient id="fundo" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#0d1a33"/>
+      <stop offset="1" stop-color="#05070d"/>
+    </radialGradient>
+    <linearGradient id="anel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="varredura" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0.55"/>
+    </linearGradient>
+    <filter id="brilho" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#fundo)"/>
+  <g stroke="#22d3ee" stroke-opacity="0.08" stroke-width="2">
+    <path d="M64 128H448M64 192H448M64 256H448M64 320H448M64 384H448M128 64V448M192 64V448M256 64V448M320 64V448M384 64V448"/>
   </g>
-  <path d="M256 256 L256 106 A150 150 0 0 1 386 181 Z" fill="#7fb8e0" opacity="0.35"/>
-  <line x1="256" y1="256" x2="386" y2="181" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
-  <circle cx="256" cy="256" r="14" fill="#ffffff"/>
-  <circle cx="318" cy="160" r="18" fill="#f39c50"/>
+  <path d="M256 256 L256 100 A156 156 0 0 1 391 178 Z" fill="url(#varredura)"/>
+  <g fill="none" filter="url(#brilho)">
+    <circle cx="256" cy="256" r="156" stroke="url(#anel)" stroke-width="14"/>
+    <circle cx="256" cy="256" r="100" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="8"/>
+    <circle cx="256" cy="256" r="44" stroke="#a78bfa" stroke-opacity="0.6" stroke-width="6"/>
+    <line x1="256" y1="256" x2="391" y2="178" stroke="#e8f1ff" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <circle cx="256" cy="256" r="14" fill="#e8f1ff"/>
+  <circle cx="322" cy="160" r="17" fill="#f472b6" filter="url(#brilho)"/>
+  <circle cx="190" cy="330" r="10" fill="#67e8f9" opacity="0.8" filter="url(#brilho)"/>
 </svg>
