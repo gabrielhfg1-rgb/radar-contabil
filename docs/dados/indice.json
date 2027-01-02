@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-02T06:02:11Z",
+ "atualizado_em": "2027-01-02T13:38:25Z",
  "meses": [
   "2027-01",
   "2026-12",
@@ -65,7 +65,7 @@
   "2009-02",
   "2005-04"
  ],
- "total": 1775,
+ "total": 1779,
  "areas": [
   {
    "id": "fiscal",
@@ -157,15 +157,15 @@
   {
    "nome": "Contábeis",
    "url": "https://www.contabeis.com.br/rss/noticias/",
-   "quando": "2027-01-02T05:59:51Z",
+   "quando": "2027-01-02T13:35:28Z",
    "ok": true,
    "lidos": 30,
-   "novos": 0
+   "novos": 2
   },
   {
    "nome": "Contábeis",
    "url": "https://www.contabeis.com.br/rss/conteudo/",
-   "quando": "2027-01-02T05:59:51Z",
+   "quando": "2027-01-02T13:35:28Z",
    "ok": true,
    "lidos": 30,
    "novos": 0
@@ -173,7 +173,7 @@
   {
    "nome": "Receita Federal",
    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/ultimas-noticias/RSS",
-   "quando": "2027-01-02T05:59:51Z",
+   "quando": "2027-01-02T13:35:28Z",
    "ok": true,
    "lidos": 15,
    "novos": 0
@@ -181,7 +181,7 @@
   {
    "nome": "Agência Senado",
    "url": "https://www12.senado.leg.br/noticias/rss",
-   "quando": "2027-01-02T05:59:51Z",
+   "quando": "2027-01-02T13:35:28Z",
    "ok": true,
    "lidos": 15,
    "novos": 0
@@ -189,7 +189,7 @@
   {
    "nome": "Agência Câmara",
    "url": "https://www.camara.leg.br/noticias/rss/dinamico/ECONOMIA",
-   "quando": "2027-01-02T05:59:51Z",
+   "quando": "2027-01-02T13:35:28Z",
    "ok": true,
    "lidos": 10,
    "novos": 0
@@ -197,7 +197,7 @@
   {
    "nome": "Agência Câmara",
    "url": "https://www.camara.leg.br/noticias/rss/dinamico/TRABALHO-E-PREVIDENCIA",
-   "quando": "2027-01-02T05:59:51Z",
+   "quando": "2027-01-02T13:35:28Z",
    "ok": true,
    "lidos": 0,
    "novos": 0
@@ -205,7 +205,7 @@
   {
    "nome": "Agência Câmara",
    "url": "https://www.camara.leg.br/noticias/rss/dinamico/INDUSTRIA-E-COMERCIO",
-   "quando": "2027-01-02T05:59:51Z",
+   "quando": "2027-01-02T13:35:28Z",
    "ok": true,
    "lidos": 0,
    "novos": 0
@@ -213,7 +213,7 @@
   {
    "nome": "Agência Câmara",
    "url": "https://www.camara.leg.br/noticias/rss/dinamico/ADMINISTRACAO-PUBLICA",
-   "quando": "2027-01-02T05:59:51Z",
+   "quando": "2027-01-02T13:35:28Z",
    "ok": true,
    "lidos": 10,
    "novos": 0
@@ -221,50 +221,50 @@
   {
    "nome": "Conjur",
    "url": "https://www.conjur.com.br/feed/",
-   "quando": "2027-01-02T05:59:51Z",
+   "quando": "2027-01-02T13:35:28Z",
    "ok": true,
    "lidos": 10,
-   "novos": 0
+   "novos": 2
   },
   {
    "nome": "STF",
    "url": "https://noticias.stf.jus.br/?post_type=postsnoticias&feed=rss2",
-   "quando": "2027-01-02T05:59:51Z",
+   "quando": "2027-01-02T13:35:28Z",
    "ok": false,
    "erro": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "nome": "STF",
    "url": "https://noticias.stf.jus.br/?s=tribut%C3%A1rio&feed=rss2",
-   "quando": "2027-01-02T05:59:51Z",
+   "quando": "2027-01-02T13:35:28Z",
    "ok": false,
    "erro": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "nome": "STF",
    "url": "https://noticias.stf.jus.br/?s=ICMS&feed=rss2",
-   "quando": "2027-01-02T05:59:51Z",
+   "quando": "2027-01-02T13:35:28Z",
    "ok": false,
    "erro": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "nome": "STF",
    "url": "https://noticias.stf.jus.br/?s=contribui%C3%A7%C3%A3o+previdenci%C3%A1ria&feed=rss2",
-   "quando": "2027-01-02T05:59:51Z",
+   "quando": "2027-01-02T13:35:28Z",
    "ok": false,
    "erro": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "nome": "STF",
    "url": "https://noticias.stf.jus.br/?s=trabalhista&feed=rss2",
-   "quando": "2027-01-02T05:59:51Z",
+   "quando": "2027-01-02T13:35:28Z",
    "ok": false,
    "erro": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "nome": "Jornal Contábil",
    "url": "https://www.jornalcontabil.com.br/feed/",
-   "quando": "2027-01-02T05:59:51Z",
+   "quando": "2027-01-02T13:35:28Z",
    "ok": true,
    "lidos": 10,
    "novos": 0
@@ -272,7 +272,7 @@
   {
    "nome": "Câmara dos Deputados",
    "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes",
-   "quando": "2027-01-02T05:59:51Z",
+   "quando": "2027-01-02T13:35:28Z",
    "ok": true,
    "lidos": 162,
    "novos": 0
@@ -280,7 +280,7 @@
   {
    "nome": "Senado Federal",
    "url": "https://legis.senado.leg.br/dadosabertos/processo",
-   "quando": "2027-01-02T05:59:51Z",
+   "quando": "2027-01-02T13:35:28Z",
    "ok": true,
    "lidos": 120,
    "novos": 0
